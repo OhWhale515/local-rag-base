@@ -1,8 +1,13 @@
-# Local RAG Knowledge Base
+# ⚖️ Local RAG Knowledge Base (LexRAG)
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FOhWhale515%2Flocal-rag-base)
+[![Get the Source](https://img.shields.io/badge/Get%20the%20Source-Gumroad-orange)](https://gumroad.com/l/25days-ai-bundle)
 
 > Secure, offline AI chat interface for analyzing massive amounts of private PDF data.
 
-Day 2 of the 25days25 sprint. Tier 4 (Dev Utility). Group A.
+**Day 2 of the [25 Days of Code](https://github.com/OhWhale515/25days25-meta) sprint.** 
+A privacy-first document analysis tool that keeps your sensitive data 100% offline.
+
 
 ---
 
